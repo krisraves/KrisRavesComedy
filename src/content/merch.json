@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "name": "Kris Raves Tee",
+      "description": "Soft black tee with the KR mic logo.",
+      "price": "$30",
+      "image": "/images/merch/tee-placeholder.svg",
+      "purchaseUrl": "https://example.com/shop/tee",
+      "featured": true
+    },
+    {
+      "name": "Signed Poster",
+      "description": "Limited-run tour poster, hand-signed.",
+      "price": "$20",
+      "image": "/images/merch/poster-placeholder.svg",
+      "purchaseUrl": "https://example.com/shop/poster",
+      "featured": false
+    }
+  ]
+}

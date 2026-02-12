@@ -1,0 +1,22 @@
+{
+  "headshots": [
+    { "src": "/images/headshots/headshot-1.svg", "alt": "Kris Raves headshot 1" },
+    { "src": "/images/headshots/headshot-2.svg", "alt": "Kris Raves headshot 2" }
+  ],
+  "onstage": [
+    { "src": "/images/onstage/onstage-1.svg", "alt": "Kris Raves performing on stage" },
+    { "src": "/images/onstage/onstage-2.svg", "alt": "Kris Raves crowd interaction" }
+  ],
+  "clipsFallback": [
+    {
+      "title": "Crowd Work in Dallas",
+      "youtubeId": "dQw4w9WgXcQ",
+      "description": "Sample fallback clip. Replace with your real clip IDs."
+    },
+    {
+      "title": "New Material Night",
+      "youtubeId": "9bZkp7q19f0",
+      "description": "Sample fallback clip. Replace with your real clip IDs."
+    }
+  ]
+}

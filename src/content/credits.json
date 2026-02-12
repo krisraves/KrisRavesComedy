@@ -1,0 +1,42 @@
+{
+  "credits": [
+    {
+      "category": "Venue",
+      "name": "Downtown Laugh Cellar",
+      "year": 2025,
+      "notes": "Headliner weekend"
+    },
+    {
+      "category": "Festival",
+      "name": "River City Comedy Fest",
+      "year": 2024,
+      "notes": "Official selection"
+    },
+    {
+      "category": "Feature",
+      "name": "Opened for Jane Example",
+      "year": 2024,
+      "notes": "Two-night feature set"
+    },
+    {
+      "category": "TV",
+      "name": "Late Set Showcase",
+      "year": 2023,
+      "notes": "Guest appearance"
+    }
+  ],
+  "references": [
+    {
+      "name": "Booking Manager A",
+      "title": "Talent Booker",
+      "organization": "Example Comedy Club",
+      "contact": "Available upon request"
+    },
+    {
+      "name": "Producer B",
+      "title": "Event Producer",
+      "organization": "City Arts Events",
+      "contact": "Available upon request"
+    }
+  ]
+}

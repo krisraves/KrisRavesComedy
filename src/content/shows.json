@@ -1,0 +1,23 @@
+{
+  "mode": "list",
+  "googleCalendarEmbedUrl": "",
+  "shows": [
+    {
+      "date": "2026-03-15",
+      "venue": "The Comedy Loft",
+      "city": "Austin, TX",
+      "ticketUrl": "https://example.com/tickets/kris-raves-austin"
+    },
+    {
+      "date": "2026-04-02",
+      "venue": "Neon Laughs",
+      "city": "Dallas, TX",
+      "ticketUrl": "https://example.com/tickets/kris-raves-dallas"
+    }
+  ],
+  "ticketPlatforms": [
+    { "label": "Eventbrite", "url": "https://www.eventbrite.com/" },
+    { "label": "Ticketmaster", "url": "https://www.ticketmaster.com/" },
+    { "label": "SeatGeek", "url": "https://www.seatgeek.com/" }
+  ]
+}

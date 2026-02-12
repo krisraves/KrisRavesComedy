@@ -1,0 +1,21 @@
+{
+  "name": "Kris Raves",
+  "legalName": "Kris Reeves",
+  "tagline": "Sharp crowd work, clean punchlines, and unforgettable nights.",
+  "description": "Official comedy website for Kris Reeves (Kris Raves): clips, credits, upcoming shows, merch, and booking details.",
+  "bookingEmail": "booking@krisraves.com",
+  "pressKitUrl": "/files/press-kit.pdf",
+  "socials": {
+    "instagram": "https://instagram.com/krisraves",
+    "youtube": "https://youtube.com/@KrisRaves",
+    "tiktok": "#",
+    "x": "#",
+    "facebook": "#",
+    "threads": "#",
+    "patreon": "#"
+  },
+  "youtube": {
+    "channelUrl": "https://youtube.com/@KrisRaves",
+    "fallbackPlaylistEmbed": "https://www.youtube.com/embed?listType=user_uploads&list=KrisRaves"
+  }
+}
