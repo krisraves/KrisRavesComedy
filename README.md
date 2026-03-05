@@ -79,6 +79,29 @@ To remap games by page, edit `src/lib/game-map.ts`.
   - Plausible: `NEXT_PUBLIC_PLAUSIBLE_DOMAIN`
   - Google Analytics: `NEXT_PUBLIC_GA_ID`
 
+
+## Environment Variables
+- `YOUTUBE_API_KEY` (optional): YouTube Data API v3 key used to fetch latest clips at build/runtime.
+- `YOUTUBE_CHANNEL_ID` (optional): Channel ID paired with `YOUTUBE_API_KEY`.
+- `NEXT_PUBLIC_PLAUSIBLE_DOMAIN` (optional): Plausible analytics domain.
+- `NEXT_PUBLIC_GA_ID` (optional): Google Analytics measurement ID.
+- `STATIC_EXPORT` (optional): Set to `true` only for static export workflows. Keep `false` for Cloudflare Pages Next.js builds.
+
+If YouTube variables are unset, the app safely falls back to `src/content/media.json` clip data.
+
+## Deployment Checks
+Run these before pushing/deploying:
+1. `npm run lint`
+2. `npx tsc --noEmit`
+3. `npm run build`
+
+### Cloudflare Pages Recommended Settings
+- **Framework preset:** Next.js
+- **Build command:** `npm run build`
+- **Build output directory:** `.next`
+- **Node.js version:** `18` or `20` (recommended: `20`)
+- **Environment variables:** set `YOUTUBE_API_KEY` and `YOUTUBE_CHANNEL_ID` only if you want live YouTube data; otherwise omit both and fallback clips are used.
+
 ## GoDaddy Deploy Options
 
 ### Option A (recommended for shared hosting): Static Export
