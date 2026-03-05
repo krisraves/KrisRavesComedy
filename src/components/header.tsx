@@ -1,14 +1,15 @@
+import type { Route } from 'next';
 import Link from 'next/link';
 import { Wordmark } from './wordmark';
 
-const nav = [
-  ['Home', '/'],
-  ['About', '/about'],
-  ['Media', '/media'],
-  ['Credits', '/credits'],
-  ['Shows', '/shows'],
-  ['Merch', '/merch'],
-  ['Contact', '/contact']
+const nav: Array<{ label: string; href: Route }> = [
+  { label: 'Home', href: '/' },
+  { label: 'About', href: '/about' },
+  { label: 'Media', href: '/media' },
+  { label: 'Credits', href: '/credits' },
+  { label: 'Shows', href: '/shows' },
+  { label: 'Merch', href: '/merch' },
+  { label: 'Contact', href: '/contact' }
 ];
 
 export function Header() {
@@ -19,7 +20,7 @@ export function Header() {
           <Wordmark />
         </Link>
         <nav aria-label="Primary" className="flex flex-wrap gap-4 text-sm font-medium text-slate-300">
-          {nav.map(([label, href]) => (
+          {nav.map(({ label, href }) => (
             <Link key={href} href={href} className="hover:text-brand-500">
               {label}
             </Link>
